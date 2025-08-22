@@ -7,7 +7,7 @@ export function Navbar(){
             <a href="/home" className="font-serif text-lg text-gray-900 hover:underline hover:text-gray-600">Home</a>
             <a href="/review" className="font-serif text-lg text-gray-900 hover:underline hover:text-gray-600">MyBooks</a>
             <a href="/contact" className="font-serif text-lg text-gray-900 hover:underline hover:text-gray-600">Browse</a>
-            <a href="/browse" className="font-serif text-lg text-gray-900 hover:underline hover:text-gray-600">Community</a>
+            <a href="/forum" className="font-serif text-lg text-gray-900 hover:underline hover:text-gray-600">Community</a>
 
             <Link href="/register" className="pl-100 font-bold font-mono text-xl text-red-300 hover:text-gray-300">Sign Up</Link>
             <Link href="/login" className="pr-10 font-bold font-mono text-xl text-red-300 hover:text-gray-300">Login</Link>
